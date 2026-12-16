@@ -1,0 +1,26 @@
+{
+  "name": "interest-rate-calculator",
+  "version": "1.0.0",
+  "description": "Interest rate calculator with Jasmine tests and Webpack build",
+  "main": "script.js",
+  "scripts": {
+    "test": "jasmine",
+    "build": "webpack"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ibm-developer-skills-network/intermediate_webdev_finalproject.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ibm-developer-skills-network/intermediate_webdev_finalproject/issues"
+  },
+  "homepage": "https://github.com/ibm-developer-skills-network/intermediate_webdev_finalproject#readme",
+  "devDependencies": {
+    "jasmine": "^7.1.0",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3"
+  }
+}
